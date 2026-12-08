@@ -1,8 +1,7 @@
 ## Jihad Karaki
+I led diagnostics for one of Europe’s largest metro networks, built reliable engineering systems, and am now developing TESSERACT, an AI agent runtime designed to act within clear boundaries. I hold a PhD in Mechanical Engineering from Politecnico di Milano and am based in Milan.
 
-I lead diagnostics for one of Europe's largest metro networks and build AI agent systems. Mechanical Engineering PhD from Politecnico di Milano, based in Milan.
-
-Most of my work sits at one intersection: **industrial systems that have to keep running, and agents that can be trusted to act.** A metro network is a good teacher for that — nothing is a test environment, false alarms have operational cost, and systems only matter if people trust them enough to use them.
+Most of my work sits at one intersection: **industrial systems that have to keep running, and results that can be trusted to act.** A metro network is a good teacher for that nothing is a test environment, false alarms have operational cost, and systems only matter if people trust them enough to use them.
 
 ### Projects
 
