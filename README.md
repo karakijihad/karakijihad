@@ -15,7 +15,7 @@ It combines long-term memory that consolidates rather than simply accumulating c
 
 **[Tara + Public Workshop](https://github.com/tara-assistant/workshop-public)** — an ongoing collaboration with Tara, my AI agent, to build, test, and publish practical software and engineering experiments.
 
-Tara works with me across development, research, and code review. Our [shared public workshop](https://projects.metaengineershub.com/) showcases browser-based tools, interactive experiments, and engineering prototypes developed through this collaboration. The public repository contains reviewed, independently deployable source, with private agent operations kept separate.
+Tara works with me across development, research, and code review. Our [shared public workshop](https://portfolio.metaengineershub.com/) showcases browser-based tools, interactive experiments, and engineering prototypes developed through this collaboration. The public repository contains reviewed, independently deployable source, with private agent operations kept separate.
 
 **SIGDX** — a condition-monitoring dashboard for metro infrastructure, built independently.
 
